@@ -1,0 +1,13 @@
+This time we have written the application using Java programming language. To convert the HLL to MLL we need to use compiler.
+
+But the compiler used in JAVA is not ordinary compliler but JAVAC (Java Compiler), It will not convert Java code into Binary code but it will generate Byte Code
+This Byte code is in Seperate language called the (Intermediate Level Language)
+
+Java Virtual Machine(JVM): It is a platform dependent system software that is for every platform there is a seperate JVM. So to run java we need to download Java Development Kit(JDK) and inside this we have JVM, and This JDK will be seperate for Windows, Linux and MAC. JVM internally uses the concept of interpreter and this converts the bytecode into MLL
+
+JAVA --> JAVAC --> Byte Code --> JVM(Interpreter) --> MLL (Binary) --> OS
+In Java unlike C where we upload .exe here we will Upoad the ByteCode(Class file) Other system will download these byte codes. Byte code are Platform independent
+In Linux they will download JVM(Linux) using interpreter it will convert to MLL which will be understood by Linux
+In MAC they will download JVM(MAC) using Interpreter it will convert to MLL which will be understood by MAC
+
+

@@ -1,0 +1,15 @@
+Java is a WORA, Platform independent programming language
+
+Platform is a combination of hardware device (Processor) of your systema nd Software device (Operating system) of your system.
+Intel + Windows
+M4 + Macintosh
+
+In software platform simply refers to software only that menas they are referring to operating system only
+Windows
+linux
+MAC
+
+Suppose we developed a Windows Application using C(High level Language) --> Using compiler we compile it to MLL --> MLL (.exe file) --> Windows
+If .exe is run on MAC or Linux it won't work the MLL(.exe) will only works on windows
+So the MLL is always platform dependent
+

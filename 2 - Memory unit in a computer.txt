@@ -1,0 +1,20 @@
+The data that is to be sent to CPU for processing should be kept somewhere so we use the Hard Disk it is the device where we place the data (HDD). To send the data from Harddisk to CPU we use BUS(BUS you can simply think that it is a set of wires) that carriers information from one unit to another unit within the system.
+
+HDD: HDD can be mechanical or magnetic or mechanical which spins motor to store device so the cpu as it is semiconductor it is fast and HDD is slower so there is mismatch and the effiency goes down.
+
+RAM: So to compensate they created RAM, all the data which used to written on Harddisk is now written in RAM and the RAM is semiconductor. RAM sends instructions very fastly to processor. But RAM is volatile it means if even for a fraction of second if the power is gone the entire data is gone and it is expensive.
+
+HDD Advantages: Non Volatile, Cheap
+RAM Advanatges: Faster data processing, It is semiconductor based technology.
+
+Saving: So any data which we want to store permananently we write it to Disk and this process of storing data from RAM to HDD is called Saving.
+
+Loading: So the HDD and processor are not directly connected. HDD is connected with RAM and RAM is connected with processor, The process of connecting HDD with RAM is called Loading
+
+File: The Storage area in hard disk is called File
+Byte: The Storage area in RAM is called Byte
+Register: The Storage in the CPU is called Register
+
+Main memory & Secondary memory: RAM is directly connected with CPU so it is called Main memory and the Harddisk (HDD) we call it as Secondary Memory which sends the data to RAM, So more the RAM, More is the computer speed. If it is less the system freezes as it is beyond the capacity of RAM
+
+Cache: This device is even more closer to CPU, This comes in middle of RAM and CPU which can be very small size in KB-MB. We cannot store anything directly here when we open any file again and again that will be automatically stored in the Cache memory and from there CPU will take instructions rather from RAM. When there is frequently requested data in that case OS will allocate that and store that date in cache. So next time processor will take it directly from Cache and as it is small size CPU will get the data quickly rather than finding it in RAM.
