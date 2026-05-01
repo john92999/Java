@@ -10,4 +10,4 @@ In Java unlike C where we upload .exe here we will Upoad the ByteCode(Class file
 In Linux they will download JVM(Linux) using interpreter it will convert to MLL which will be understood by Linux
 In MAC they will download JVM(MAC) using Interpreter it will convert to MLL which will be understood by MAC
 
-
+So this way java is called WORA(Write once Run anywhere)
