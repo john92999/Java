@@ -1,0 +1,12 @@
+Data Types in Java are divided into two types
+1) Primitive and it has
+
+a) Intiger --> Byte(1 byte (8 bits))  2^7 - 2^7-1 -128-127, Short(2 bytes), Int (4 bytes), Long (8 bytes )
+b) Float --> Double(8 bytes) this is default in java, Float (4 bytes)
+c) Character --> Character (2 bytes)
+d) Boolean --> True or False
+
+double num  = 5.6
+float num = 5.6f
+
+boolean b = true
