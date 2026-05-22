@@ -2,7 +2,7 @@ CPU Consists of transistors - Processor is of semiconductor technology , PNP or 
 
 If we want something to do from the processor we need to communicate to do it or we need to instruct to do it.
 
-Machine Level Language Instructions - This is givinary binary input to transistor, If we give set of instructions it is called program if we give thsi instruction to processor it will give the output
+Machine Level Language Instructions - This is giving binary input to transistor, If we give set of instructions it is called program if we give this instruction to processor it will give the output
 010101
 101011
 001010
