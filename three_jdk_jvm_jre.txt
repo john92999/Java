@@ -1,0 +1,10 @@
+JDK - Java Development Kit 
+This is used to compile the Human written code to bytecode
+
+JVM - Java Virtual machine
+the code which has been compiled will be run on JVM, To make java platform independent instead of running the byte code on OS we will run in JVM
+
+JRE - Java runtime environment
+This is a layer on top of JVM. The code which we have written will require some other files to run this will have all the extra files, Extra classes and all the inbuilt classes but ultimatley the code will run on JVM
+
+JDK run on top of JVM and JRE

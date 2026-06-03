@@ -1,0 +1,11 @@
+Everything in Java is treated as object.
+
+Every object knows something and every object does something
+
+Every object has properties and Behaviour.
+
+In Java if we want to create object we need a class in class we define what the object should contain.
+
+Objects will be created in JVM but i need to give the Blueprint(Class files).
+
+We create class files --> Compiled to create byte code --> Byte Code goes to JVM --> It will create the object
