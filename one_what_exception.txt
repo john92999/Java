@@ -1,0 +1,7 @@
+Errors:
+
+1. Compile Time error/Syntax error: errors that occur during compilation
+2. Logical error: errors that occur when the program runs but produces incorrect results like we have written program for 2+2 but it is giving 5 instaed of 4
+3. Run Time error: errors that occur when the program runs but causes the program to crash or behave unexpectedly suppose we have written program to open a file but the file is not present in the directory then it will give run time error.
+
+We have to make sure that there are no Runtime errors so that our application willnot stop automatically so for this we do exception handling
