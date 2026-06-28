@@ -1,5 +1,0 @@
-When we are running an application the software which we have written it will run in the OS
-And below the OS is the hardware
-if in our Sofware we did 2+2 operation then it will goto CPU and CPU will do the operation, The CPU can do multi tasking and it runs on principle of time sharing first ot will execute one thing next another and next another.
-Eg games ball will be moving at same timw, Players will be moving and Crowd will be cheering everything happens at same time it is called Multi Threading
-
