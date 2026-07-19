@@ -1,6 +1,0 @@
-Reading operation = Buffer reader/File Reader
-Writing operation = FileWriter/ Buffer Writer
-
-These will read or write the file in the form of characters, If we want to store Bollean or number etc.. we use printwriter
-
-Byteformat / Bytes --> If we donot want to store the data as it is rather we would convert it into series of bytes if someone opens they cannot understand anything the process is called Serilization and if we want to use the file we call it Deserialization

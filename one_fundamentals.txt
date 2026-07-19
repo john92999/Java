@@ -1,9 +1,0 @@
-IO is also called file handling
-
-The program which we will be executing will be executed in the RAM, when we execute the program JRE will run on the RAM and within this we have JVM and this JVM will make use of this run time data.
-
-in JVM memory for object will be allocated whenever we execute a method in order to execute the defination of the method on the stack area stack frame would be created and the entire program will be executed in JVM.
-
-Once the program is over JVM will shut down once the JVM is shutdown whatever memory allocations have been allocated within the Heap area or within the Runtime stack that would be deallocated by the JVM. So this is happening on the RAM and the JVM shutdowns and memory will be deallocated and again if you want the data you have to run the program.
-
-if we want the objects to be permanently stored we have to make use of harddisk or DBMS. When i execute Java program can i establish connection from Java to harddisk and store the data in the harddisk. If the Java program is able to establish the connection to the harddisk then we have to use the concept of IO 
