@@ -1,6 +1,0 @@
-Testing VS Unit testing
-
-A group of methods or group of classes can be called as oneunit of a application.
-Maybe 100 classes can be divided into 20 units
-
-Unit Testing talks about testing application in units we will develop a test and write the code based on the test and i will run the test and this is totally different from usual approach of testing an application which is done after developing the whole application

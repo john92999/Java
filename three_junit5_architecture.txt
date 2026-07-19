@@ -1,8 +1,0 @@
-Platform is the fundemental of the Junit5, which provides the environment to run our tests which consist of test runners this is the Core of the Junit5 architecture
-As a developer we will not be using the platform, Though platform is the one which is the core of the entire architecture
-
-The API which is being used is Jupiter API which consists all the methods for the assertion, Which we are going to use to write the tests and platform will be able to run the tests which we have written.
-
-To use older features of Junit 4 or before we need to use API Vintage and we have to use this API in order to run the existing test which we have written and we want that to be running in Junit 5 we want to use Junit5 to run the tests
-
-Apart from that we have extension it will just enhance the testing capability of Junit5 it's like we have our own API and we can make use of platform withot using the Jupiter

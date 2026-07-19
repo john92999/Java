@@ -1,0 +1,9 @@
+Data: It refres to information about an entity it could be facts and figures
+Database: It is the storage area (Collection of data)
+DBMS: The database is managed by the concept of DBMS
+RDBMS: Relational DBMS is there to manage the DBMS it is here where data is stored in the form of tables
+SQL: It is the Language which we use to work with Relational DBMS
+MySQL: It is one of the RDBMS which we will use, SQL is the language for DBMS
+Database Components: Client Component and Server Component
+    Server Component: It is the Place where we will be storing the data (Data storage area)
+    Client Component: It is the place where we write our SQL in order to query over the DB 
