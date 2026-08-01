@@ -1,9 +1,0 @@
-For the Java application to store data in database we will connect the Java application to Database through JDBC
-
-To use first we need to import the required package
-Load and Register the Driver
-Esatablish the connection
-Create the Statement
-Execute the query
-Process the result
-Close the Connection

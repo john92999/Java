@@ -1,0 +1,5 @@
+Once the webbrowser sends request to the Webserver, Webserver will respond back sometimes client will get the static response and sometimes the dynamic response
+
+To get static response we need the HTML and CSS. Static respinse which we will get the same response
+
+To get the Dynamic response for every user response will be different. To get the dynaic response we use servlets in java

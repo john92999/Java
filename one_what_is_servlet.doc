@@ -1,0 +1,54 @@
+Client
+Any machine that connects to another computer to request a service is called a client. To use services available on the internet, a client typically needs browser software  this is what lets it seek out and consume services hosted elsewhere.
+
+Server
+A server is a machine (or software program) equipped to offer services over a network. It can handle a single request or thousands simultaneously, which is what allows one application to serve users all around the world.
+
+Web Server
+When that server is specifically set up to provide access to the World Wide Web, we call it a web server.
+
+HTTP
+The client and server "talk" to each other using the HTTP protocol — this is the agreed-upon language/format for requests and responses. The client sends a request, the server processes it and sends back a response.
+
+IP Address vs Port Number
+This is the part people usually mix up, so here's the breakdown:
+
+- IP address → gets you to the correct machine (the doorstep of the building).
+- Port number → gets you to the correct application on that machine (the specific apartment/room inside the building).
+
+Why do you need both? Because a single server machine can host multiple applications at once (a web app, a database, an email service, etc.). The IP address alone only tells the client which physical machine to reach — it doesn't say which application on that machine you want. The port number is what specifies that.
+
+So the full path looks like:
+
+```
+IP Address  →  reaches the server machine
+Port Number →  reaches the specific application on that machine
+```
+
+DNS (behind the scenes)
+Nobody wants to memorize IP addresses like `142.250.183.14`, so DNS (Domain Name System) works behind the scenes to translate human-friendly domain names (like `google.com`) into the actual IP address of the server. When you type a URL into your browser, DNS quietly resolves it to an IP address before the request is even sent.
+
+ Putting it all together
+
+```
+Client (browser)
+   │
+   │  "I want google.com"
+   ▼
+DNS  →  translates "google.com" into an IP address
+   │
+   ▼
+IP Address  →  finds the correct server machine
+   │
+   ▼
+Port Number →  finds the correct application on that machine
+   │
+   ▼
+HTTP Request/Response  →  the actual conversation happens
+```
+
+Servlet is a simple Java program residing on the server computer, Within the server computer we will be having the software within that we have the web container where Java program will be residing. Such a java program which will have capability to handle the http request coming and to generate the dynamic response back to the client such java program we call the servlet
+
+To make a computer a server it should have the server software we have developed a application and we want to keep within the server and if we are keeping the application in the server hat means we are deploying the application, Application can be used by anyone by requesting the web.
+
+And the server software which we will be using in Tomcat which is free
