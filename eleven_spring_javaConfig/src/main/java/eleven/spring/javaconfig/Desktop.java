@@ -1,6 +1,8 @@
 package eleven.spring.javaconfig;
 
+import org.springframework.stereotype.Component;
 
+@Component("com2")
 public class Desktop implements Computer
 {
     public Desktop()

@@ -30,3 +30,38 @@ Also here we can use more than one name and these names are case sensitive
     }
 
 For scope will we use @scope annottation
+
+Intaed of wrting all these we can add @Component at top of all the classes and then in appconfig use @ComponentScan
+
+    @Configuration
+    @ComponentScan("eleven.spring.javaconfig")
+    public class AppConfig
+
+if we use @Autowired on top of object it will search for the object inside the container
+
+    @Autowired
+    private Computer com;
+
+here we are using inetrface if there are 2 classes which uses the interface
+then we can use @Qualifier with the class name to use the specific class
+
+    @Autowired
+    @Qualifier("laptop")
+    private Computer com;
+
+or if there is class with the interface if we want to use different name
+
+    @Autowired
+    @Qualifier("com2")
+    private Computer com;
+    
+    @Component("com2")
+    public class Desktop implements Computer
+
+If there are 2 classes which implements the interface then we get error because it don't know which class to pick so now we are using @Qualifier
+instead of @Qualifier we can use @primary
+
+The Scope of this we can use @Scope("prototype")
+
+
+if we want to inject a value we can use @value

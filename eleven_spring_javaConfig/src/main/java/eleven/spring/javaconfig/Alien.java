@@ -1,8 +1,17 @@
 package eleven.spring.javaconfig;
 
+import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.beans.factory.annotation.Qualifier;
+import org.springframework.stereotype.Component;
+
+@Component
 public class Alien
 {
     private int age;
+
+    @Autowired
+    //@Qualifier("laptop")
+    @Qualifier("com2")
     private Computer com;
     public Alien()
     {
