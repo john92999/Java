@@ -1,0 +1,149 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="fe80f13c-a44e-4d5f-9a53-7c8041b6180e" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/../eight_spring_constructorInjection/.idea/encodings.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../eight_spring_constructorInjection/.idea/encodings.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../eight_spring_constructorInjection/.idea/vcs.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../eight_spring_constructorInjection/.idea/vcs.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../eight_spring_constructorInjection/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../eight_spring_constructorInjection/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../eight_spring_constructorInjection/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../eight_spring_constructorInjection/pom.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../eight_spring_constructorInjection/src/main/java/eight/spring/constructorInjection/Alien.java" beforeDir="false" afterPath="$PROJECT_DIR$/../eight_spring_constructorInjection/src/main/java/eight/spring/constructorInjection/Alien.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../eight_spring_constructorInjection/src/main/java/eight/spring/constructorInjection/App.java" beforeDir="false" afterPath="$PROJECT_DIR$/../eight_spring_constructorInjection/src/main/java/eight/spring/constructorInjection/App.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../eight_spring_constructorInjection/src/main/java/eight/spring/constructorInjection/Laptop.java" beforeDir="false" afterPath="$PROJECT_DIR$/../eight_spring_constructorInjection/src/main/java/eight/spring/constructorInjection/Laptop.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../eight_spring_constructorInjection/src/main/java/eight/spring/constructorInjection/README.md" beforeDir="false" afterPath="$PROJECT_DIR$/../eight_spring_constructorInjection/src/main/java/eight/spring/constructorInjection/README.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../eight_spring_constructorInjection/src/main/resources/spring.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../eight_spring_constructorInjection/src/main/resources/spring.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../eight_spring_constructorInjection/src/test/java/eight/spring/constructorInjection/AppTest.java" beforeDir="false" afterPath="$PROJECT_DIR$/../eight_spring_constructorInjection/src/test/java/eight/spring/constructorInjection/AppTest.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../first_SpringBootDemo/first_SpringBootDemo/mvnw.cmd" beforeDir="false" afterPath="$PROJECT_DIR$/../first_SpringBootDemo/first_SpringBootDemo/mvnw.cmd" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../first_SpringBootDemo/first_SpringBootDemo/src/main/java/first/example/first_SpringBootDemo/Alien.java" beforeDir="false" afterPath="$PROJECT_DIR$/../first_SpringBootDemo/first_SpringBootDemo/src/main/java/first/example/first_SpringBootDemo/Alien.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../first_SpringBootDemo/first_SpringBootDemo/src/main/java/first/example/first_SpringBootDemo/main.txt" beforeDir="false" afterPath="$PROJECT_DIR$/../first_SpringBootDemo/first_SpringBootDemo/src/main/java/first/example/first_SpringBootDemo/main.txt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../five_Spring/.idea/.gitignore" beforeDir="false" afterPath="$PROJECT_DIR$/../five_Spring/.idea/.gitignore" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../five_Spring/.idea/encodings.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../five_Spring/.idea/encodings.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../five_Spring/.idea/vcs.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../five_Spring/.idea/vcs.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../five_Spring/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../five_Spring/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../five_Spring/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../five_Spring/pom.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../five_Spring/src/main/java/five/spring/Alien.java" beforeDir="false" afterPath="$PROJECT_DIR$/../five_Spring/src/main/java/five/spring/Alien.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../five_Spring/src/main/java/five/spring/App.java" beforeDir="false" afterPath="$PROJECT_DIR$/../five_Spring/src/main/java/five/spring/App.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../five_Spring/src/main/java/five/spring/Laptop.java" beforeDir="false" afterPath="$PROJECT_DIR$/../five_Spring/src/main/java/five/spring/Laptop.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../five_Spring/src/main/resources/spring.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../five_Spring/src/main/resources/spring.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../five_Spring/src/test/java/five/spring/AppTest.java" beforeDir="false" afterPath="$PROJECT_DIR$/../five_Spring/src/test/java/five/spring/AppTest.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../four.spring/.idea/.gitignore" beforeDir="false" afterPath="$PROJECT_DIR$/../four.spring/.idea/.gitignore" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../four.spring/.idea/encodings.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../four.spring/.idea/encodings.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../four.spring/.idea/vcs.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../four.spring/.idea/vcs.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../four.spring/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../four.spring/pom.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../four.spring/src/main/java/four/spring/Alien.java" beforeDir="false" afterPath="$PROJECT_DIR$/../four.spring/src/main/java/four/spring/Alien.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../four.spring/src/main/java/four/spring/App.java" beforeDir="false" afterPath="$PROJECT_DIR$/../four.spring/src/main/java/four/spring/App.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../four.spring/src/main/java/four/spring/main.txt" beforeDir="false" afterPath="$PROJECT_DIR$/../four.spring/src/main/java/four/spring/main.txt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../four.spring/src/main/resources/spring.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../four.spring/src/main/resources/spring.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../four.spring/src/test/java/four/spring/AppTest.java" beforeDir="false" afterPath="$PROJECT_DIR$/../four.spring/src/test/java/four/spring/AppTest.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../nine_spring/.idea/.gitignore" beforeDir="false" afterPath="$PROJECT_DIR$/../nine_spring/.idea/.gitignore" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../nine_spring/.idea/encodings.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../nine_spring/.idea/encodings.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../nine_spring/.idea/vcs.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../nine_spring/.idea/vcs.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../nine_spring/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../nine_spring/pom.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../nine_spring/src/main/java/nine/spring/Alien.java" beforeDir="false" afterPath="$PROJECT_DIR$/../nine_spring/src/main/java/nine/spring/Alien.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../nine_spring/src/main/java/nine/spring/App.java" beforeDir="false" afterPath="$PROJECT_DIR$/../nine_spring/src/main/java/nine/spring/App.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../nine_spring/src/main/java/nine/spring/Computer.java" beforeDir="false" afterPath="$PROJECT_DIR$/../nine_spring/src/main/java/nine/spring/Computer.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../nine_spring/src/main/java/nine/spring/Desktop.java" beforeDir="false" afterPath="$PROJECT_DIR$/../nine_spring/src/main/java/nine/spring/Desktop.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../nine_spring/src/main/java/nine/spring/Laptop.java" beforeDir="false" afterPath="$PROJECT_DIR$/../nine_spring/src/main/java/nine/spring/Laptop.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../nine_spring/src/main/java/nine/spring/README.md" beforeDir="false" afterPath="$PROJECT_DIR$/../nine_spring/src/main/java/nine/spring/README.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../nine_spring/src/main/resources/spring.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../nine_spring/src/main/resources/spring.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../nine_spring/src/test/java/nine/spring/AppTest.java" beforeDir="false" afterPath="$PROJECT_DIR$/../nine_spring/src/test/java/nine/spring/AppTest.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../nine_spring_interface/.idea/workspace.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../seven_spring_refAttribute/.idea/encodings.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../seven_spring_refAttribute/.idea/encodings.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../seven_spring_refAttribute/.idea/vcs.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../seven_spring_refAttribute/.idea/vcs.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../seven_spring_refAttribute/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../seven_spring_refAttribute/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../seven_spring_refAttribute/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../seven_spring_refAttribute/pom.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../seven_spring_refAttribute/src/main/java/seven/spring/refattribute/Alien.java" beforeDir="false" afterPath="$PROJECT_DIR$/../seven_spring_refAttribute/src/main/java/seven/spring/refattribute/Alien.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../seven_spring_refAttribute/src/main/java/seven/spring/refattribute/App.java" beforeDir="false" afterPath="$PROJECT_DIR$/../seven_spring_refAttribute/src/main/java/seven/spring/refattribute/App.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../seven_spring_refAttribute/src/main/java/seven/spring/refattribute/Laptop.java" beforeDir="false" afterPath="$PROJECT_DIR$/../seven_spring_refAttribute/src/main/java/seven/spring/refattribute/Laptop.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../seven_spring_refAttribute/src/main/java/seven/spring/refattribute/README.md" beforeDir="false" afterPath="$PROJECT_DIR$/../seven_spring_refAttribute/src/main/java/seven/spring/refattribute/README.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../seven_spring_refAttribute/src/main/resources/spring.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../seven_spring_refAttribute/src/main/resources/spring.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../seven_spring_refAttribute/src/test/java/seven/spring/refattribute/AppTest.java" beforeDir="false" afterPath="$PROJECT_DIR$/../seven_spring_refAttribute/src/test/java/seven/spring/refattribute/AppTest.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../six_spring/.idea/.gitignore" beforeDir="false" afterPath="$PROJECT_DIR$/../six_spring/.idea/.gitignore" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../six_spring/.idea/encodings.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../six_spring/.idea/encodings.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../six_spring/.idea/vcs.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../six_spring/.idea/vcs.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../six_spring/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../six_spring/pom.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../six_spring/src/main/java/six/spring/Alien.java" beforeDir="false" afterPath="$PROJECT_DIR$/../six_spring/src/main/java/six/spring/Alien.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../six_spring/src/main/java/six/spring/App.java" beforeDir="false" afterPath="$PROJECT_DIR$/../six_spring/src/main/java/six/spring/App.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../six_spring/src/main/java/six/spring/Laptop.java" beforeDir="false" afterPath="$PROJECT_DIR$/../six_spring/src/main/java/six/spring/Laptop.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../six_spring/src/main/java/six/spring/README.md" beforeDir="false" afterPath="$PROJECT_DIR$/../six_spring/src/main/java/six/spring/README.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../six_spring/src/main/resources/spring.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../six_spring/src/main/resources/spring.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../six_spring/src/test/java/six/spring/AppTest.java" beforeDir="false" afterPath="$PROJECT_DIR$/../six_spring/src/test/java/six/spring/AppTest.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ten_spring_lazyinit/.idea/encodings.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../ten_spring_lazyinit/.idea/encodings.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ten_spring_lazyinit/.idea/vcs.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../ten_spring_lazyinit/.idea/vcs.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ten_spring_lazyinit/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../ten_spring_lazyinit/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ten_spring_lazyinit/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../ten_spring_lazyinit/pom.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ten_spring_lazyinit/src/main/java/ten/spring/lazyinit/Alien.java" beforeDir="false" afterPath="$PROJECT_DIR$/../ten_spring_lazyinit/src/main/java/ten/spring/lazyinit/Alien.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ten_spring_lazyinit/src/main/java/ten/spring/lazyinit/App.java" beforeDir="false" afterPath="$PROJECT_DIR$/../ten_spring_lazyinit/src/main/java/ten/spring/lazyinit/App.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ten_spring_lazyinit/src/main/java/ten/spring/lazyinit/Computer.java" beforeDir="false" afterPath="$PROJECT_DIR$/../ten_spring_lazyinit/src/main/java/ten/spring/lazyinit/Computer.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ten_spring_lazyinit/src/main/java/ten/spring/lazyinit/Desktop.java" beforeDir="false" afterPath="$PROJECT_DIR$/../ten_spring_lazyinit/src/main/java/ten/spring/lazyinit/Desktop.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ten_spring_lazyinit/src/main/java/ten/spring/lazyinit/Laptop.java" beforeDir="false" afterPath="$PROJECT_DIR$/../ten_spring_lazyinit/src/main/java/ten/spring/lazyinit/Laptop.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ten_spring_lazyinit/src/main/java/ten/spring/lazyinit/README.md" beforeDir="false" afterPath="$PROJECT_DIR$/../ten_spring_lazyinit/src/main/java/ten/spring/lazyinit/README.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ten_spring_lazyinit/src/main/resources/spring.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../ten_spring_lazyinit/src/main/resources/spring.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ten_spring_lazyinit/src/test/java/ten/spring/lazyinit/AppTest.java" beforeDir="false" afterPath="$PROJECT_DIR$/../ten_spring_lazyinit/src/test/java/ten/spring/lazyinit/AppTest.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../three_spring/.idea/.gitignore" beforeDir="false" afterPath="$PROJECT_DIR$/../three_spring/.idea/.gitignore" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../three_spring/.idea/encodings.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../three_spring/.idea/encodings.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../three_spring/.idea/vcs.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../three_spring/.idea/vcs.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../three_spring/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../three_spring/pom.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../three_spring/src/main/java/three/spring/Alien.java" beforeDir="false" afterPath="$PROJECT_DIR$/../three_spring/src/main/java/three/spring/Alien.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../three_spring/src/main/java/three/spring/App.java" beforeDir="false" afterPath="$PROJECT_DIR$/../three_spring/src/main/java/three/spring/App.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../three_spring/src/main/java/three/spring/main.txt" beforeDir="false" afterPath="$PROJECT_DIR$/../three_spring/src/main/java/three/spring/main.txt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../three_spring/src/test/java/three/spring/AppTest.java" beforeDir="false" afterPath="$PROJECT_DIR$/../three_spring/src/test/java/three/spring/AppTest.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../two_SpringBootDemo/two_SpringBootDemo/mvnw.cmd" beforeDir="false" afterPath="$PROJECT_DIR$/../two_SpringBootDemo/two_SpringBootDemo/mvnw.cmd" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../two_SpringBootDemo/two_SpringBootDemo/src/main/java/two/example/two_SpringBootDemo/Alien.java" beforeDir="false" afterPath="$PROJECT_DIR$/../two_SpringBootDemo/two_SpringBootDemo/src/main/java/two/example/two_SpringBootDemo/Alien.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../two_SpringBootDemo/two_SpringBootDemo/src/main/java/two/example/two_SpringBootDemo/Laptop.java" beforeDir="false" afterPath="$PROJECT_DIR$/../two_SpringBootDemo/two_SpringBootDemo/src/main/java/two/example/two_SpringBootDemo/Laptop.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../two_SpringBootDemo/two_SpringBootDemo/src/main/java/two/example/two_SpringBootDemo/main.txt" beforeDir="false" afterPath="$PROJECT_DIR$/../two_SpringBootDemo/two_SpringBootDemo/src/main/java/two/example/two_SpringBootDemo/main.txt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../two_SpringBootDemo/untitled/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../two_SpringBootDemo/untitled/.idea/workspace.xml" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/.." />
+  </component>
+  <component name="ProjectColorInfo"><![CDATA[{
+  "associatedIndex": 7,
+  "fromUser": false
+}]]></component>
+  <component name="ProjectId" id="3Hx4rF3mijq2CeUPIofvD58EAqu" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Maven. [org.apache.maven.plugins:maven-archetype-plugin:RELEASE:generate].executor": "Run",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "SHARE_PROJECT_CONFIGURATION_FILES": "true",
+    "codeWithMe.voiceChat.enabledByDefault": "false",
+    "git-widget-placeholder": "21-spring-framework",
+    "kotlin-language-version-configured": "true"
+  }
+}]]></component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="fe80f13c-a44e-4d5f-9a53-7c8041b6180e" name="Changes" comment="" />
+      <created>1786796583808</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1786796583808</updated>
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+</project>
