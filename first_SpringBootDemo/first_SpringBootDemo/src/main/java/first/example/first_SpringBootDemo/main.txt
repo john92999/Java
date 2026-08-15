@@ -1,0 +1,41 @@
+SpringApplication.run it activates the spring framework it also has the container where we can create Apring Beans
+
+Spring is responsible to create the objects and these objects are called beans
+
+Any object which is created or Managed by spring are called beans
+
+SpringApplication.run(FirstSpringBootDemoApplication.class, args); is how we run the container
+
+If we want to call the Alien from the main method we need to create a object but as said spring we create the objects so below code we are creating the object ourselves
+
+		Alien obj  = new Alien();
+		obj.code();
+
+To make spring create the object
+We can see SpringApplication.run, and the run returns the object of ConfigurableApplicationContext
+
+	public static ConfigurableApplicationContext run(Class<?> primarySource, String... args) {
+		return run(new Class<?>[] { primarySource }, args);
+	}
+
+
+And the ConfigurableApplicationContext extends ApplicationContext
+
+public interface ConfigurableApplicationContext extends ApplicationContext, Lifecycle, Closeable
+
+This means if we can use this run method return value we got the application context object
+
+So we write ApplicationContext context = SpringApplication.run(FirstSpringBootDemoApplication.class, args);
+
+So using this context we have a way to communicate with the IOC container
+
+Instead of Alien obj  = new Alien(); we write
+Alien obj  = context.getBean(Alien.class);
+
+getbean means get object of Alien class
+
+
+But the IOC Container will be able to give you this object only if the object is there in the container
+To make the spring to tell create the object of the class Alien we will write Annotation(@Component) on class
+
+If there are 100 classes we don't want spring to create all the classes we want only some class which we will be using by using the Annotation(@Component) we will say for which to create object and for which class it shouldnot

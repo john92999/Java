@@ -1,0 +1,16 @@
+if the Alien class depends on another object
+Eg: If we want to write code we need a machine
+
+But if we create a new class and write @Component it will not work
+
+@Component
+public class Laptop {
+
+    public void compile(){
+        System.out.println("Compiling");
+    }
+}
+
+beacuse the container SpringApplication.run(TwoSpringBootDemoApplication.class, args); we are calling from main but this laptop is called in anothetr class the laptop object will be created but it cannot be called by another class
+
+We have to write Annotation(@Autowired) to call it from another class, Then it will be sping's responsibility to search for that class inside classes too.
