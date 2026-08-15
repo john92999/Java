@@ -1,0 +1,20 @@
+First we need to have Hibernate class which is represtation of Tbale in Database. Thr table in the databse is called the entity class
+
+We need to have the configuration file hibernate.config.xml in this we need to give the mapping details and Databse details
+
+Next we need to create the configuration object we need to create a inbuilt method configure using this method we need to add this configuration file into the configuration object. Now this configuration file will have the configuration details.
+
+In the configuration object we need to create the object of Session Factory.
+
+Session Factory consists of all the objects which are needed for our hibernate project.
+
+To invoke we need to use BuildSessionFactory()
+
+Next we need to open the session it will give the session. Next we can do the operation using the session object.
+
+If we want to do Update, delete or Modify the data from session we need to get the Transact object from that we can perform the operation. This transaction object is needed if we do insertion operation, Updation Operation or the deletion operation.
+
+If it is a non select such as if we want to perform Data Retrival operation or we can say select operation
+
+once we do the operation we will be commiting the operation and once all of the task that we want to perform is over we need to close the resources.
+
