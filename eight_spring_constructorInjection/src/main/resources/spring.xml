@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xsi:schemaLocation="
+        http://www.springframework.org/schema/beans http://www.springframework.org/schema/beans/spring-beans.xsd">
+
+    <bean id="alien1" class="eight.spring.constructorInjection.Alien">
+
+        <!--<property name="lap" ref="laptop"></property>!-->
+
+        <!--<constructor-arg type="eight.spring.constructorInjection.Laptop" ref="laptop"></constructor-arg>
+        <constructor-arg type="int" value="20" ></constructor-arg>!-->
+
+        <!--<constructor-arg index="2" ref="laptop"></constructor-arg>
+        <constructor-arg index="0" value="18" ></constructor-arg>
+        <constructor-arg index="1" value="21000" ></constructor-arg>!-->
+
+        <constructor-arg name="lap1" ref="laptop"></constructor-arg>
+        <constructor-arg name="age" value="18" ></constructor-arg>
+        <constructor-arg name="salary" value="21000" ></constructor-arg>
+
+    </bean>
+    <bean id="laptop" class="eight.spring.constructorInjection.Laptop"></bean>
+
+</beans>

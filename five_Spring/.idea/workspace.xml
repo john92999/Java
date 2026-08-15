@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="51352a0d-7d09-40a5-af9c-d5df83d011d5" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/encodings.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/pom.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/five/spring/Alien.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/five/spring/App.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/five/spring/Laptop.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/spring.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/test/java/five/spring/AppTest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../four.spring/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../four.spring/.idea/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../four.spring/.idea/encodings.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../four.spring/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../four.spring/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../four.spring/pom.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../four.spring/src/main/java/four/spring/Alien.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../four.spring/src/main/java/four/spring/App.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../four.spring/src/main/java/four/spring/main.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../four.spring/src/main/resources/spring.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../four.spring/src/test/java/four/spring/AppTest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../six_spring/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../six_spring/.idea/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../six_spring/.idea/encodings.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../six_spring/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../six_spring/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../six_spring/pom.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../six_spring/src/main/java/six/spring/Alien.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../six_spring/src/main/java/six/spring/App.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../six_spring/src/main/resources/spring.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../six_spring/src/test/java/six/spring/AppTest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../three_spring/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../three_spring/.idea/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../three_spring/.idea/encodings.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../three_spring/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../three_spring/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../three_spring/pom.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../three_spring/src/main/java/three/spring/Alien.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../three_spring/src/main/java/three/spring/App.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../three_spring/src/main/java/three/spring/main.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../three_spring/src/test/java/three/spring/AppTest.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../six_spring/src/main/java/six/spring/Laptop.java" beforeDir="false" afterPath="$PROJECT_DIR$/../six_spring/src/main/java/six/spring/Laptop.java" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/.." />
+  </component>
+  <component name="ProjectColorInfo"><![CDATA[{
+  "associatedIndex": 0,
+  "fromUser": false
+}]]></component>
+  <component name="ProjectId" id="3HwbYXRQsV5TR8Lcv0Qrhdj8Aoe" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Application.App.executor": "Run",
+    "Maven. [org.apache.maven.plugins:maven-archetype-plugin:RELEASE:generate].executor": "Run",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "codeWithMe.voiceChat.enabledByDefault": "false",
+    "git-widget-placeholder": "21-spring-framework",
+    "kotlin-language-version-configured": "true",
+    "nodejs_package_manager_path": "npm"
+  }
+}]]></component>
+  <component name="RecentsManager">
+    <key name="CreateClassDialog.RecentsKey">
+      <recent name="five.spring" />
+    </key>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="51352a0d-7d09-40a5-af9c-d5df83d011d5" name="Changes" comment="" />
+      <created>1786782129655</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1786782129655</updated>
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+</project>

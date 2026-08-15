@@ -1,0 +1,9 @@
+if we want to do spring using maven we need to add the dependencies manually
+
+so from the maven repository we will add the sring context dependency.
+
+And then use this Applin clas sto call the spring objectcationContext context = new ClassPathXmlApplicationContext("beans-spring.xml"); in the main
+
+getBean will the object but if we want Alien object we need to typecast so we use (Alien)
+
+When we run this code we will get the previous code it will give the error Bean Factory not initialised

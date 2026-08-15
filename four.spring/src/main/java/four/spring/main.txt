@@ -1,0 +1,26 @@
+When we run that code we will get the previous code it will give the error Bean Factory not initialised
+
+So we are able to get the container but in the container it is not able to find the alien object
+
+We have to talk to spring to manage the Alein class, To talk we can use java based config, XML and Annotation in the first two we have used Annotation now we will use XML
+
+So first we will create a XML file. In Source main we have to create a folder called the resources and in resources create a XML file
+
+To create a bean we will use the bean tag and in that we need to give some id and the class in which it is present the id="alien" class="four.spring.Alien"
+
+Add this in spring.xml file
+
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xsi:schemaLocation="
+        http://www.springframework.org/schema/beans http://www.springframework.org/schema/beans/spring-beans.xsd">
+
+    <bean id="alien" class="four.spring.Alien">
+
+    </bean>
+
+</beans>
+
+
+
